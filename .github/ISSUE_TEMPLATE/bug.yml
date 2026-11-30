@@ -1,0 +1,70 @@
+name: Signaler un bug
+description: Quelque chose ne fonctionne pas comme prévu dans EddyFlix.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de prendre le temps de signaler ce problème.
+        **Les tickets sont publics : n'écrivez aucun mot de passe, clé API ou code PIN.**
+  - type: input
+    id: version
+    attributes:
+      label: Version d'EddyFlix
+      placeholder: "0.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: freebox
+    attributes:
+      label: Freebox
+      options:
+        - Freebox Delta (Player Devialet)
+        - Autre (préciser dans la description)
+    validations:
+      required: true
+  - type: input
+    id: jellyfin
+    attributes:
+      label: Version de Jellyfin
+      description: "Jellyfin > Tableau de bord > À propos"
+      placeholder: "le numéro affiché dans À propos"
+  - type: textarea
+    id: etapes
+    attributes:
+      label: Ce que vous avez fait
+      description: Les étapes pour reproduire le problème.
+      placeholder: |
+        1. Fiche d'un film
+        2. Bouton « Bande-annonce »
+        3. OK
+    validations:
+      required: true
+  - type: textarea
+    id: resultat
+    attributes:
+      label: Ce qui s'est passé
+      placeholder: "Écran noir pendant 5 s, puis retour à la fiche."
+    validations:
+      required: true
+  - type: textarea
+    id: attendu
+    attributes:
+      label: Ce que vous attendiez
+      placeholder: "La bande-annonce démarre."
+    validations:
+      required: true
+  - type: dropdown
+    id: frequence
+    attributes:
+      label: Fréquence
+      options:
+        - À chaque fois
+        - Parfois
+        - Une seule fois
+  - type: textarea
+    id: captures
+    attributes:
+      label: Photo de l'écran ou journal
+      description: Glissez une photo ici, ou collez les lignes utiles de la sortie de Qt Creator.
