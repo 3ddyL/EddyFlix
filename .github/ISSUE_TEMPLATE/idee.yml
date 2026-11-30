@@ -1,0 +1,23 @@
+name: Proposer une idée
+description: Une amélioration ou une nouvelle fonction pour EddyFlix.
+title: "[Idée] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: situation
+    attributes:
+      label: Dans quelle situation ?
+      description: Ce que vous essayez de faire, et ce qui vous gêne aujourd'hui.
+      placeholder: "Quand je regarde une série avec les enfants, j'aimerais…"
+    validations:
+      required: true
+  - type: textarea
+    id: proposition
+    attributes:
+      label: Votre idée
+      description: Comment vous imaginez la solution (facultatif).
+  - type: textarea
+    id: autre
+    attributes:
+      label: Autres informations
+      description: Exemples dans d'autres applications, photo, croquis…
