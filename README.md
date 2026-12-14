@@ -33,7 +33,7 @@ Vos films et séries Jellyfin sur le Player Devialet et le Player Révolution, p
 - Fiches complètes : résumé, note, distribution et filmographies, « Ma liste », vu / non vu.
 - Séries : navigation par saison, passer l'intro, enchaînement automatique des épisodes.
 - Langues audio et sous-titres mémorisés par profil.
-- Chapitres du film avec vignettes (touche Bas pendant la lecture) et « Dans le même esprit » sur chaque fiche *(version 1.2)*.
+- Chapitres du film avec vignettes (touche Bas pendant la lecture) et « Dans le même esprit » sur chaque fiche *(version 2.1)*.
 - Lecture directe des fichiers, sans réencodage quand le Player sait les lire.
 
 <p align="center"><img src="docs/fiche.jpg" alt="Fiche d'un film" width="800"></p>
@@ -48,7 +48,7 @@ Pas encore de serveur ? Le premier écran propose de découvrir EddyFlix avec le
 
 ## Formats et conversion par le serveur
 
-EddyFlix lit vos fichiers tels quels avec le lecteur vidéo du Player, et ne fait appel à Jellyfin pour une conversion que si le Player ne sait pas lire le format *(version 1.2)* :
+EddyFlix lit vos fichiers tels quels avec le lecteur vidéo du Player, et ne fait appel à Jellyfin pour une conversion que si le Player ne sait pas lire le format *(version 2.1)* :
 
 | Cas | Ce que fait EddyFlix | Serveur nécessaire |
 |---|---|---|
