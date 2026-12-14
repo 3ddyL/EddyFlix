@@ -31,7 +31,8 @@ Vos films et séries Jellyfin sur le Player Devialet et le Player Révolution, p
 - Fiches complètes : résumé, note, distribution et filmographies, « Ma liste », vu / non vu.
 - Séries : navigation par saison, passer l'intro, enchaînement automatique des épisodes.
 - Langues audio et sous-titres mémorisés par profil.
-- Lecture directe des fichiers, sans réencodage.
+- Chapitres du film avec vignettes (touche Bas pendant la lecture) et « Dans le même esprit » sur chaque fiche *(version 1.2)*.
+- Lecture directe des fichiers, sans réencodage quand le Player sait les lire.
 
 <p align="center"><img src="docs/fiche.jpg" alt="Fiche d'un film" width="800"></p>
 
@@ -43,7 +44,22 @@ Vos films et séries Jellyfin sur le Player Devialet et le Player Révolution, p
 
 Pas encore de serveur ? Le premier écran propose de découvrir EddyFlix avec le serveur de démonstration de Jellyfin, et un QR code mène au [guide d'installation](https://eddyflix.leddy.info/installation.html).
 
-Sur le Player Révolution, privilégiez le H.264 en 1080p : ce Player ne lit ni le HEVC, ni la 4K, ni le HDR. Détails sur la page [Compatibilité et formats](https://eddyflix.leddy.info/compatibilite.html).
+## Formats et conversion par le serveur
+
+EddyFlix lit vos fichiers tels quels avec le lecteur vidéo du Player, et ne fait appel à Jellyfin pour une conversion que si le Player ne sait pas lire le format *(version 1.2)* :
+
+| Cas | Ce que fait EddyFlix | Serveur nécessaire |
+|---|---|---|
+| Son **Dolby TrueHD** (copies de Blu-ray) | le son est converti en AC3 5.1, l'image est copiée sans perte | n'importe lequel, même la VM d'une Freebox Delta |
+| Image **HEVC, 4K, HDR, Dolby Vision, AV1** sur le **Player Révolution** | l'image est convertie en H.264 1080p pendant la lecture | **puissant** : PC ou mini-PC Intel récent (N100 ou mieux) avec l'accélération matérielle (Intel QuickSync) activée dans Jellyfin |
+
+Réglages par profil :
+- **Son TrueHD** : « Converti par le serveur » (par défaut) ou « Lu tel quel » si vous avez un ampli TrueHD.
+- **Conversion de l'image** : « Automatique » (par défaut : **activée sur le Player Révolution, désactivée sur le Player Devialet**, qui lit presque tout), « Activée » ou « Désactivée ».
+
+> ⚠️ **Conversion de l'image : il faut un serveur puissant.** Un Raspberry Pi, la plupart des petits NAS et la machine virtuelle d'une Freebox n'y arrivent pas : la lecture saccade ou échoue. Dans ce cas, désactivez la conversion et privilégiez des fichiers en **H.264 1080p**, que le Player Révolution lit directement.
+
+La fiche de chaque film indique le format et ce qu'en fera votre Player (vert : lu directement, orange : converti par le serveur ou lisible avec réserve, rouge : non lisible). Détails sur la page [Compatibilité et formats](https://eddyflix.leddy.info/compatibilite.html).
 
 > **EddyFlix ne contient aucun film ni aucune série** et ne donne accès à aucun catalogue : l'application affiche uniquement les vidéos que vous possédez déjà sur votre serveur Jellyfin.
 
