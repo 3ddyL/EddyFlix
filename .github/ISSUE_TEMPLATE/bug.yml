@@ -13,7 +13,7 @@ body:
     attributes:
       label: Version d'EddyFlix
       description: "Affichée en bas de l'écran « Qui regarde ? »"
-      placeholder: "1.1"
+      placeholder: "2.2"
     validations:
       required: true
   - type: dropdown
@@ -39,6 +39,15 @@ body:
       label: Format du film concerné (si c'est un problème de lecture)
       description: "Affiché sous l'affiche, dans la fiche du film"
       placeholder: "1080p · H.264 · AC3 5.1"
+  - type: textarea
+    id: technique
+    attributes:
+      label: Informations techniques (problème de lecture, à partir de la version 2.2)
+      description: "Pendant la lecture du film, appuyez sur la touche 0 de la télécommande : un panneau « Informations techniques » s'affiche. Prenez-le en photo et glissez-la ici, ou recopiez ses lignes (Mode, Vidéo, Son, Serveur, Vitesse, Réseau)."
+      placeholder: |
+        Mode : Via Jellyfin : image convertie en H.264
+        Vitesse : 18 i/s · x0,8 le temps réel : TROP LENT
+        Réseau : 102 Mb/s au dernier test
   - type: textarea
     id: etapes
     attributes:
