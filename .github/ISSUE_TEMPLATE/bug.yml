@@ -12,15 +12,18 @@ body:
     id: version
     attributes:
       label: Version d'EddyFlix
-      placeholder: "0.1"
+      description: "Affichée en bas de l'écran « Qui regarde ? »"
+      placeholder: "1.1"
     validations:
       required: true
   - type: dropdown
     id: freebox
     attributes:
-      label: Freebox
+      label: Player Freebox
       options:
-        - Freebox Delta (Player Devialet)
+        - Player Devialet (Freebox Delta)
+        - Player Devialet (Freebox Ultra)
+        - Player Révolution
         - Autre (préciser dans la description)
     validations:
       required: true
@@ -30,6 +33,12 @@ body:
       label: Version de Jellyfin
       description: "Jellyfin > Tableau de bord > À propos"
       placeholder: "le numéro affiché dans À propos"
+  - type: input
+    id: format
+    attributes:
+      label: Format du film concerné (si c'est un problème de lecture)
+      description: "Affiché sous l'affiche, dans la fiche du film"
+      placeholder: "1080p · H.264 · AC3 5.1"
   - type: textarea
     id: etapes
     attributes:
@@ -66,5 +75,5 @@ body:
   - type: textarea
     id: captures
     attributes:
-      label: Photo de l'écran ou journal
-      description: Glissez une photo ici, ou collez les lignes utiles de la sortie de Qt Creator.
+      label: Photo de l'écran
+      description: Glissez une photo de la télé ici, c'est souvent le plus utile.
