@@ -6,7 +6,9 @@ Vos films et séries Jellyfin sur le Player Devialet et le Player Révolution, p
 <p align="center">
 <a href="https://eddyflix.leddy.info">Site et guide d'installation</a> ·
 <a href="https://eddyflix.leddy.info/compatibilite.html">Formats compatibles</a> ·
+<a href="https://eddyflix.leddy.info/tutoriels.html">Tutoriels</a> ·
 <a href="https://eddyflix.leddy.info/faq.html">FAQ</a> ·
+<a href="https://eddyflix.leddy.info/presse.html">Revue de presse</a> ·
 <a href="../../issues/new/choose">Signaler un bug ou proposer une idée</a>
 </p>
 
@@ -62,6 +64,17 @@ Réglages par profil :
 La fiche de chaque film indique le format et ce qu'en fera votre Player (vert : lu directement, orange : converti par le serveur ou lisible avec réserve, rouge : non lisible). Détails sur la page [Compatibilité et formats](https://eddyflix.leddy.info/compatibilite.html).
 
 > **EddyFlix ne contient aucun film ni aucune série** et ne donne accès à aucun catalogue : l'application affiche uniquement les vidéos que vous possédez déjà sur votre serveur Jellyfin.
+
+## Tutoriels pas à pas
+
+- [Bien nommer et ranger ses films et séries](https://eddyflix.leddy.info/ranger.html)
+- [Avoir des sous-titres en français](https://eddyflix.leddy.info/soustitres.html)
+- [Préparer EddyFlix pour la famille](https://eddyflix.leddy.info/famille.html) : profils, codes PIN, contrôle parental
+- [Convertir une vidéo avec HandBrake](https://eddyflix.leddy.info/convertir.html) : pour le Player Révolution
+
+## Ils en parlent
+
+- **Univers Freebox**, 5 décembre 2026 : [Un abonné Freebox lance une nouvelle application sur le FreeStore pour créer son propre Netflix](https://www.universfreebox.com/article/602238/un-abonne-freebox-lance-une-nouvelle-application-sur-le-free-store-pour-creer-son-propre-netflix)
 
 ## Signaler un bug ou proposer une idée
 
