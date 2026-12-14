@@ -74,6 +74,7 @@ La fiche de chaque film indique le format et ce qu'en fera votre Player (vert : 
 
 ## Ils en parlent
 
+- **News-Eco** (communiqué de Bisatel Telecom), 7 décembre 2026 : [Player Devialet : un Netflix personnel pour 1,90 €, sans abonnement](https://www.news-eco.com/communique/player-devialet-un-netflix-personnel-pour-190-e-sans-abonnement/)
 - **Univers Freebox**, 5 décembre 2026 : [Un abonné Freebox lance une nouvelle application sur le FreeStore pour créer son propre Netflix](https://www.universfreebox.com/article/602238/un-abonne-freebox-lance-une-nouvelle-application-sur-le-free-store-pour-creer-son-propre-netflix)
 
 ## Signaler un bug ou proposer une idée
