@@ -58,10 +58,13 @@ EddyFlix lit vos fichiers tels quels avec le lecteur vidéo du Player, et ne fai
 Réglages par profil :
 - **Son TrueHD** : « Converti par le serveur » (par défaut) ou « Lu tel quel » si vous avez un ampli TrueHD.
 - **Conversion de l'image** : « Automatique » (par défaut : **activée sur le Player Révolution, désactivée sur le Player Devialet**, qui lit presque tout), « Activée » ou « Désactivée ».
+- **Films incompatibles** : « Lecture possible » (par défaut) ou « Lecture bloquée » : un film que ce Player ne sait pas lire ne se lance pas, pratique pour les enfants.
+
+Ces réglages sont rangés dans **Réglages > Compatibilité** (les réglages sont classés par catégories : Profil, Langues, Lecture, Compatibilité, Serveur).
 
 > ⚠️ **Conversion de l'image : il faut un serveur puissant.** Un Raspberry Pi, la plupart des petits NAS et la machine virtuelle d'une Freebox n'y arrivent pas : la lecture saccade ou échoue. Dans ce cas, désactivez la conversion et privilégiez des fichiers en **H.264 1080p**, que le Player Révolution lit directement.
 
-La fiche de chaque film indique le format et ce qu'en fera votre Player (vert : lu directement, orange : converti par le serveur ou lisible avec réserve, rouge : non lisible). Détails sur la page [Compatibilité et formats](https://eddyflix.leddy.info/compatibilite.html).
+La fiche de chaque film indique le format et ce qu'en fera votre Player (vert : lu directement, orange : converti par le serveur ou lisible avec réserve, rouge : non lisible) ; les films non lisibles portent aussi un pictogramme rouge ⊘ sur leur affiche. Détails sur la page [Compatibilité et formats](https://eddyflix.leddy.info/compatibilite.html).
 
 > **EddyFlix ne contient aucun film ni aucune série** et ne donne accès à aucun catalogue : l'application affiche uniquement les vidéos que vous possédez déjà sur votre serveur Jellyfin.
 
@@ -71,6 +74,9 @@ La fiche de chaque film indique le format et ce qu'en fera votre Player (vert : 
 - [Avoir des sous-titres en français](https://eddyflix.leddy.info/soustitres.html)
 - [Préparer EddyFlix pour la famille](https://eddyflix.leddy.info/famille.html) : profils, codes PIN, contrôle parental
 - [Convertir une vidéo avec HandBrake](https://eddyflix.leddy.info/convertir.html) : pour le Player Révolution
+- [Bandes-annonces et musiques de générique](https://eddyflix.leddy.info/bandes-annonces.html)
+- [« Passer l'intro » avec Intro Skipper](https://eddyflix.leddy.info/intro-skipper.html)
+- [Un serveur Intel pour le Player Révolution](https://eddyflix.leddy.info/serveur-intel.html) : conversion de l'image avec Intel Quick Sync
 
 ## Ils en parlent
 
