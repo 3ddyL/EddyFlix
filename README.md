@@ -80,6 +80,7 @@ La fiche de chaque film indique le format et ce qu'en fera votre Player (vert : 
 
 ## Ils en parlent
 
+- **Univers Freebox**, 15 décembre 2026 : [L'application d'un abonné pour créer son propre Netflix confirme sa compatibilité avec le Player Révolution et fait le plein de nouveautés](https://www.universfreebox.com/article/602841/freebox-lapplication-dun-abonne-pour-creer-son-propre-netflix-confirme-sa-compatibilite-avec-le-player-revolution-et-fait-le-plein-de-nouveautes)
 - **News-Eco** (communiqué de Bisatel Telecom), 7 décembre 2026 : [Player Devialet : un Netflix personnel pour 1,90 €, sans abonnement](https://www.news-eco.com/communique/player-devialet-un-netflix-personnel-pour-190-e-sans-abonnement/)
 - **Univers Freebox**, 5 décembre 2026 : [Un abonné Freebox lance une nouvelle application sur le FreeStore pour créer son propre Netflix](https://www.universfreebox.com/article/602238/un-abonne-freebox-lance-une-nouvelle-application-sur-le-free-store-pour-creer-son-propre-netflix)
 
