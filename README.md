@@ -84,6 +84,10 @@ La fiche de chaque film indique le format et ce qu'en fera votre Player (vert : 
 - **News-Eco** (communiqué de Bisatel Telecom), 7 décembre 2026 : [Player Devialet : un Netflix personnel pour 1,90 €, sans abonnement](https://www.news-eco.com/communique/player-devialet-un-netflix-personnel-pour-190-e-sans-abonnement/)
 - **Univers Freebox**, 5 décembre 2026 : [Un abonné Freebox lance une nouvelle application sur le FreeStore pour créer son propre Netflix](https://www.universfreebox.com/article/602238/un-abonne-freebox-lance-une-nouvelle-application-sur-le-free-store-pour-creer-son-propre-netflix)
 
+## Rejoindre la bêta ou écrire en privé
+
+Les nouveautés passent d'abord par une version bêta. Pour y participer, ou pour une question privée : [formulaire de contact](https://eddyflix.leddy.info/beta.html) (réponse par e-mail).
+
 ## Signaler un bug ou proposer une idée
 
 Onglet **[Issues](../../issues)** > **New issue**, puis « Signaler un bug » ou « Proposer une idée ».
