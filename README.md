@@ -21,7 +21,7 @@ Vos films et séries Jellyfin sur le Player Devialet et le Player Révolution, p
 - **« Ce soir on regarde ? »**, **historique**, pastille **Nouveau**, **chapitres** dans la fiche, **notes personnelles**, **EddyFlix Replay**.
 - **Sous-titres réglables**, suite des **sagas**, recherche par **année**, heure de fin, **mise en veille** programmée, informations techniques (touche 0).
 
-Détail complet dans la [page de la version 2.2](../../releases). Vous voulez la tester ? [Rejoindre la bêta](https://eddyflix.leddy.info/beta.html).
+Détail complet dans la [journal des versions](CHANGELOG.md). Vous voulez la tester ? [Rejoindre la bêta](https://eddyflix.leddy.info/beta.html).
 
 <p align="center">
 <img src="docs/ce-soir.jpg" alt="Ce soir on regarde ?" width="400">
