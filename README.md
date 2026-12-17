@@ -14,9 +14,23 @@ Vos films et séries Jellyfin sur le Player Devialet et le Player Révolution, p
 
 <p align="center"><img src="docs/accueil.jpg" alt="Accueil d'EddyFlix" width="800"></p>
 
+## Nouveautés de la version 2.2 (bêta)
+
+- **Écran de veille Freebox** : choisissez EddyFlix dans les réglages d'écran de veille du Player, pour un diaporama de vos films et séries.
+- **Mot de passe avec des lettres** (touche Menu dans la fenêtre du code), **mode simplifié** pour les enfants.
+- **« Ce soir on regarde ? »**, **historique**, pastille **Nouveau**, **chapitres** dans la fiche, **notes personnelles**, **EddyFlix Replay**.
+- **Sous-titres réglables**, suite des **sagas**, recherche par **année**, heure de fin, **mise en veille** programmée, informations techniques (touche 0).
+
+Détail complet dans la [page de la version 2.2](../../releases). Vous voulez la tester ? [Rejoindre la bêta](https://eddyflix.leddy.info/beta.html).
+
+<p align="center">
+<img src="docs/ce-soir.jpg" alt="Ce soir on regarde ?" width="400">
+<img src="docs/ecran-veille.jpg" alt="Écran de veille" width="400">
+</p>
+
 ## Pensé pour toute la famille
 
-- **Un profil pour chacun** : avatar, couleur et code PIN à 4 chiffres facultatif. Chacun retrouve ses reprises, sa liste, ses films vus, sa langue et ses sous-titres.
+- **Un profil pour chacun** : avatar, couleur, code PIN ou mot de passe facultatif. Chacun retrouve ses reprises, sa liste, ses films vus, sa langue et ses sous-titres.
 - **Contrôle parental** : l'âge maximum fixé dans Jellyfin s'applique, les titres au-delà n'apparaissent pas sur le profil.
 - **Le dé** : plus de « on regarde quoi ? ». Un film jamais vu tiré au sort selon le temps disponible, en écartant les genres de votre choix.
 - **Des suggestions par profil** : « Parce que vous avez regardé… », « Avec [acteur] », « Réalisé par… ».
