@@ -1,7 +1,7 @@
 <p align="center"><img src="logo.svg" alt="EddyFlix" width="420"></p>
 
 <p align="center"><strong>La médiathèque familiale de votre Freebox</strong><br>
-Vos films et séries Jellyfin sur le Player Devialet et le Player Révolution, présentés comme sur une plateforme de streaming.</p>
+Vos films, séries, musique et photos Jellyfin sur le Player Devialet et le Player Révolution, présentés comme sur une plateforme de streaming.</p>
 
 <p align="center">
 <a href="https://eddyflix.leddy.info">Site et guide d'installation</a> ·
@@ -14,14 +14,30 @@ Vos films et séries Jellyfin sur le Player Devialet et le Player Révolution, p
 
 <p align="center"><img src="docs/accueil.jpg" alt="Accueil d'EddyFlix" width="800"></p>
 
-## Nouveautés de la version 2.2 (bêta)
+## Nouveau dans la version 2.3 : la musique et les photos
+
+- **Onglet Musique** : « À la une » (écoutés récemment, titres favoris, playlists, genres), albums, artistes et clips musicaux.
+- **Lecture en cours** : pochette en grand, **paroles synchronisées** (ou en plein écran façon karaoké), spectre animé, minuterie avec fondu.
+- **Mix instantané** sans fin, **titres favoris**, **playlists Jellyfin**, **genres**, **volume égalisé** d'un album à l'autre, musique dans la recherche.
+- **Mini-lecteur** sur les autres écrans, piloté par les touches lecture / pause et suivant de la télécommande.
+- **Onglet Photos** : dossiers, photos triées par date, vidéos de famille et **diaporama**.
+- **EddyFlix Replay** : une page « votre année en musique ».
+
+<p align="center">
+<img src="docs/musique.jpg" alt="Lecture en cours avec paroles synchronisées" width="400">
+<img src="docs/photos.jpg" alt="Onglet Photos" width="400">
+</p>
+
+Pour préparer vos fichiers : [Préparer sa musique et ses photos](https://eddyflix.leddy.info/musique-photos.html).
+
+## Nouveautés de la version 2.2
 
 - **Écran de veille Freebox** : choisissez EddyFlix dans les réglages d'écran de veille du Player, pour un diaporama de vos films et séries.
 - **Mot de passe avec des lettres** (touche Menu dans la fenêtre du code), **mode simplifié** pour les enfants.
 - **« Ce soir on regarde ? »**, **historique**, pastille **Nouveau**, **chapitres** dans la fiche, **notes personnelles**, **EddyFlix Replay**.
 - **Sous-titres réglables**, suite des **sagas**, recherche par **année**, heure de fin, **mise en veille** programmée, informations techniques (touche 0).
 
-Détail complet dans la [journal des versions](CHANGELOG.md). Vous voulez la tester ? [Rejoindre la bêta](https://eddyflix.leddy.info/beta.html).
+Détail complet dans le [journal des versions](CHANGELOG.md). Vous voulez la tester ? [Rejoindre la bêta](https://eddyflix.leddy.info/beta.html).
 
 <p align="center">
 <img src="docs/ce-soir.jpg" alt="Ce soir on regarde ?" width="400">
@@ -84,7 +100,10 @@ La fiche de chaque film indique le format et ce qu'en fera votre Player (vert : 
 
 ## Tutoriels pas à pas
 
+Installer Jellyfin : [Windows 11](https://eddyflix.leddy.info/jellyfin-windows.html) · [Mac](https://eddyflix.leddy.info/jellyfin-macos.html) · [Raspberry Pi](https://eddyflix.leddy.info/jellyfin-raspberry-pi.html) · [Synology](https://eddyflix.leddy.info/jellyfin-synology.html) · [QNAP](https://eddyflix.leddy.info/jellyfin-qnap.html) · [Docker et Portainer](https://eddyflix.leddy.info/jellyfin-docker.html) · [machine virtuelle de la Freebox Delta](https://eddyflix.leddy.info/installation.html#freebox)
+
 - [Bien nommer et ranger ses films et séries](https://eddyflix.leddy.info/ranger.html)
+- [Préparer sa musique et ses photos](https://eddyflix.leddy.info/musique-photos.html) : albums, paroles, volume égalisé, photos de famille
 - [Avoir des sous-titres en français](https://eddyflix.leddy.info/soustitres.html)
 - [Préparer EddyFlix pour la famille](https://eddyflix.leddy.info/famille.html) : profils, codes PIN, contrôle parental
 - [Convertir une vidéo avec HandBrake](https://eddyflix.leddy.info/convertir.html) : pour le Player Révolution
