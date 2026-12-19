@@ -8,6 +8,7 @@ Vos films, séries, musique et photos Jellyfin sur le Player Devialet et le Play
 <a href="https://eddyflix.leddy.info/compatibilite.html">Formats compatibles</a> ·
 <a href="https://eddyflix.leddy.info/tutoriels.html">Tutoriels</a> ·
 <a href="https://eddyflix.leddy.info/faq.html">FAQ</a> ·
+<a href="https://eddyflix.leddy.info/comparatif.html">EddyFlix et Jellyfin</a> ·
 <a href="https://eddyflix.leddy.info/presse.html">Revue de presse</a> ·
 <a href="../../issues/new/choose">Signaler un bug ou proposer une idée</a>
 </p>
@@ -16,17 +17,25 @@ Vos films, séries, musique et photos Jellyfin sur le Player Devialet et le Play
 
 ## Nouveau dans la version 2.3 : la musique et les photos
 
-- **Onglet Musique** : « À la une » (écoutés récemment, titres favoris, playlists, genres), albums, artistes et clips musicaux.
-- **Lecture en cours** : pochette en grand, **paroles synchronisées** (ou en plein écran façon karaoké), spectre animé, minuterie avec fondu.
-- **Mix instantané** sans fin, **titres favoris**, **playlists Jellyfin**, **genres**, **volume égalisé** d'un album à l'autre, musique dans la recherche.
-- **Mini-lecteur** sur les autres écrans, piloté par les touches lecture / pause et suivant de la télécommande.
-- **Onglet Photos** : dossiers, photos triées par date, vidéos de famille et **diaporama**.
+- **Onglet Musique** : « À la une » (écoutés récemment, titres favoris, playlists, genres), albums, artistes en cercle et clips musicaux.
+- **25 genres illustrés** (dont la K-pop), fournis avec l'application.
+- **Lecture en cours** : pochette en grand, **paroles synchronisées** (ou en plein écran façon karaoké), spectre animé, minuterie avec fondu,
+  boutons à l'écran et **ligne du temps** pour avancer ou reculer.
+- **Touches de la télécommande** partout : ▶‖ lecture / pause, << >> titre précédent / suivant, P- aléatoire, P+ répéter, Muet.
+- **Mix instantané** sans fin, **titres favoris**, **playlists Jellyfin**, **volume égalisé** d'un album à l'autre, musique dans la recherche.
+- **Mini-lecteur** en haut à droite, sous l'heure, sur les autres écrans.
+- **Onglet Photos** : dossiers, vue **par mois**, **photos favorites**, souvenirs **« Il y a 1 an, 3 ans… »**, **photo du jour** sur l'accueil,
+  **diaporama en musique** (vitesse, ordre, zoom lent), infos de la photo (touche 0), vidéos de famille.
+- **Écran de veille** : affiches des films, toutes vos photos ou un album au choix.
 - **EddyFlix Replay** : une page « votre année en musique ».
 
 <p align="center">
-<img src="docs/musique.jpg" alt="Lecture en cours avec paroles synchronisées" width="400">
-<img src="docs/photos.jpg" alt="Onglet Photos" width="400">
+<img src="docs/musique.jpg" alt="Lecture en cours avec paroles synchronisées et boutons à l'écran" width="400">
+<img src="docs/photos.jpg" alt="Onglet Photos avec les souvenirs du jour" width="400">
 </p>
+<p align="center"><img src="docs/genres.jpg" alt="Les genres musicaux illustrés" width="800"></p>
+
+Ce qu'EddyFlix ajoute à l'application Jellyfin : [le comparatif](https://eddyflix.leddy.info/comparatif.html).
 
 Pour préparer vos fichiers : [Préparer sa musique et ses photos](https://eddyflix.leddy.info/musique-photos.html).
 
