@@ -15,6 +15,20 @@ Vos films, séries, musique et photos Jellyfin sur le Player Devialet et le Play
 
 <p align="center"><img src="docs/accueil.jpg" alt="Accueil d'EddyFlix" width="800"></p>
 
+## Bientôt dans la version 2.4 : le blind test familial
+
+Votre musique devient un jeu : un extrait de **15 secondes**, **4 propositions**, et il faut trouver le **titre** ou l'**artiste**.
+
+- **En solo** pour battre son record, ou **à plusieurs** : on choisit les joueurs parmi les profils et on se passe la télécommande.
+- **La musique au choix** : toute la médiathèque, un genre, une playlist ou une décennie.
+- **À deviner** : le titre, l'artiste, ou les deux au hasard.
+- **Plus on est rapide, plus on marque** (3, 2 ou 1 point), et le **record** de chaque profil est retenu.
+
+<p align="center">
+<img src="docs/blind-test.jpg" alt="Blind test : la bonne réponse avec la pochette" width="400">
+<img src="docs/blind-test-scores.jpg" alt="Blind test : le classement et les records" width="400">
+</p>
+
 ## Nouveau dans la version 2.3 : la musique et les photos
 
 - **Onglet Musique** : « À la une » (écoutés récemment, titres favoris, playlists, genres), albums, artistes en cercle et clips musicaux.
