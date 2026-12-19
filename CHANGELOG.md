@@ -1,8 +1,48 @@
 # Historique des versions
 
+## 2.3 — décembre 2026
+
+La version de la musique et des photos.
+
+### Musique
+- **Onglet Musique** : « À la une » (écoutés récemment, titres favoris, playlists, genres), albums, ajouts récents, artistes, genres, playlists, titres favoris, tout en aléatoire, et clips musicaux.
+- **25 genres illustrés** fournis avec l'application (dont la K-pop) ; OK lance le genre en aléatoire, Menu affiche ses albums.
+- **Lecture en cours** : pochette en grand, **paroles synchronisées** à côté de la pochette ou **en plein écran façon karaoké**, spectre animé.
+- **Boutons à l'écran** (aléatoire, précédent, lecture, suivant, répéter) et **ligne du temps** : Haut pour la sélectionner, Gauche / Droite pour reculer ou avancer. Les boutons et l'aide s'effacent seuls et reviennent à la première touche.
+- **Mix instantané** sans fin à partir d'un titre, d'un album, d'un artiste ou d'une playlist.
+- **Titres favoris** et **playlists Jellyfin** : ajouter un titre, créer une playlist depuis la télécommande.
+- **Volume égalisé** d'un album à l'autre (option).
+- **Minuterie** : arrêt à la fin du titre ou après 15 à 90 minutes, en fondu.
+- **Musique dans la recherche** : albums, artistes et titres.
+- **Mini-lecteur** en haut à droite, sous l'heure, sur les autres écrans : Droite au bout d'une rangée ou Bas depuis Réglages / le profil pour l'utiliser ; × ou la touche ● pour le masquer.
+- **EddyFlix Replay** : une page « votre année en musique ».
+
+### Photos
+- **Onglet Photos** : vos dossiers, les photos datées et les vidéos de famille.
+- **Souvenirs « Il y a 1 an, 3 ans… »** : les photos prises à la même date les années passées, en tête des dossiers.
+- **Photo du jour** sur l'accueil (option).
+- **Vue par date** (une rangée par mois) et **photos favorites** propres à chaque profil.
+- **Diaporama en musique** : la musique en cours, toute la musique en aléatoire, vos titres favoris ou une playlist.
+- **Réglages du diaporama** : 4, 6 ou 10 secondes par photo, ordre chronologique ou aléatoire, sous-dossiers compris ou non, zoom lent.
+- **Infos de la photo** (touche 0) : date et heure, dimensions, appareil, réglages de prise de vue, lieu.
+- **Écran de veille** : affiches des films comme avant, toutes vos photos, ou un album au choix.
+
+### Télécommande
+- Les touches sont les mêmes partout : **▶‖** lecture / pause, **<< >>** titre précédent / suivant (−10 s / +30 s pendant une vidéo), **P-** aléatoire, **P+** répéter, **Muet**.
+- L'aide en bas de l'écran montre les touches avec les mêmes dessins que la télécommande.
+
+### Améliorations
+- Réglages : nouvelles catégories **Musique** et **Photos**.
+- Une ligne de paroles trop longue rétrécit puis passe sur deux lignes au lieu d'être coupée.
+- Photos d'artiste en cercle ; pluriels corrigés (« 1 album », « 1 titre »).
+- Aide de la lecture vidéo plus compacte ; carte de l'épisode suivant lisible sur les images claires.
+- Le compteur « 1 / 24 » des Films et Séries a été déplacé pour laisser la place au mini-lecteur.
+
+Guide complet : https://eddyflix.leddy.info/guide.html · Préparer sa musique et ses photos : https://eddyflix.leddy.info/musique-photos.html
+
 ## 2.2 (bêta) — décembre 2026
 
-Version **bêta** : déployée sur Factory, en cours de test avant sa publication pour tous sur le FreeStore.
+Version **bêta**, testée sur Factory.
 
 ### Nouveautés
 - **Écran de veille Freebox** : EddyFlix apparaît dans la liste des écrans de veille du Player (Réglages Freebox > Affichage > Réglages de l'écran de veille). Diaporama des images de vos films et séries, avec titre et heure ; écran noir au bout d'une heure. Dernier profil sans code, contrôle parental respecté.
