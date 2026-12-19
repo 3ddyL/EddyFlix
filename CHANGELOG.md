@@ -1,5 +1,50 @@
 # Historique des versions
 
+## 2.4 — décembre 2026
+
+La version des jeux en famille et de la maison sur la télé.
+
+### Jeux en famille
+- **Blind test** (onglet Musique, puce Blind test), en style « jeu de société » : votre profil est coché d'office, d'autres profils se cochent pour jouer à plusieurs.
+- **À deviner** : le titre, l'artiste, les deux au hasard, ou **l'année de sortie**.
+- **En équipes** : rouges contre bleus, à une seule télécommande ; chaque équipe se concerte et répond à son tour.
+- **Note sur 100** (les points sur le maximum possible) : les parties de 5 ou de 20 questions se comparent. **Top 10 des records** affiché avant et après la partie.
+- Fin de partie : **Rejouer** avec les mêmes réglages, **Nouvelle partie** pour changer les réglages, ou Terminer.
+- **Ciné-quiz** (onglet Films, puce Ciné-quiz) : trouver le film d'après son image, d'abord pixelisée puis de plus en plus nette, ou d'après sa musique.
+  Tous les films, films et séries, un genre ou une décennie ; propositions du même genre ; top 10 à part.
+
+### Musique
+- **Karaoké** par défaut : la ligne en cours se colore au fil du chant, mot à mot quand le fichier de paroles le permet.
+- **Quatre façons de lire les paroles**, à changer avec **P+ / P-** : karaoké, ligne par ligne, défilement, une ligne géante. Retenue pour chaque profil.
+- **Romanisation** des paroles japonaises, chinoises, coréennes et russes avec le plugin Jellyfin Fancy Lyrics : sous les paroles, à la place, ou masquée. Le titre et l'artiste aussi.
+- Avec Fancy Lyrics : les paroles manquantes sont cherchées sur LRCLIB à l'écoute, et le décalage réglé pour un titre est appliqué.
+- **Mix du jour** : différent chaque jour et pour chaque profil. **Radios de vos artistes** : une radio sans fin pour vos artistes les plus écoutés,
+  aussi depuis « Lecture en cours » (Menu > Radio de l'artiste).
+- La puce « Audio » s'appelle maintenant **Albums**.
+
+### Photos
+- Nouvelle puce **Diaporama** : toutes vos photos, au hasard. Pendant le défilement, la touche Menu ajoute ou change la musique, la met en pause,
+  règle la vitesse, l'ordre (au hasard ou par date) et le zoom.
+- « Favorites » devient **Favoris**.
+
+### Lecture
+- **Chercher des sous-titres en ligne** pendant la lecture (touche i, colonne Sous-titres), avec le plugin Open Subtitles de Jellyfin :
+  Jellyfin les télécharge et EddyFlix les affiche aussitôt.
+
+### La maison
+- **La sonnette sur la télé** (Réglages > Maison) : avec Home Assistant, toute sonnette qu'il connaît (Ring, Nest, Aqara…) affiche
+  « On sonne à la porte » et l'image de la caméra dans un coin de l'écran, **sans couper le film** ni prendre la main sur la télécommande.
+- Configuration par **QR code** : la clé d'accès de Home Assistant est chiffrée sur le téléphone, le site ne peut pas la lire et l'efface dès que le Player l'a récupérée.
+- Choix de la sonnette et de la caméra, durée d'affichage, bouton Tester.
+
+### Ambiance et réglages
+- **Thème de Noël** : neige sur l'accueil, bonnet sur le logo et rangée « Films de Noël » trouvée toute seule ; automatique en décembre, toujours ou jamais.
+- **QR codes** dans les réglages : le tutoriel du site s'ouvre sur le téléphone.
+
+### Améliorations
+- **Mini-lecteur** plus facile à atteindre : Droite au bout de n'importe quelle rangée, ligne de puces ou grille, ou Droite depuis le profil.
+- Les choix de lecture des paroles et de romanisation sont bien retenus d'une fois sur l'autre.
+
 ## 2.3 — décembre 2026
 
 La version de la musique et des photos.

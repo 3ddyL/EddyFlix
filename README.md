@@ -15,21 +15,33 @@ Vos films, séries, musique et photos Jellyfin sur le Player Devialet et le Play
 
 <p align="center"><img src="docs/accueil.jpg" alt="Accueil d'EddyFlix" width="800"></p>
 
-## Bientôt dans la version 2.4 : le blind test familial
+## Nouveau dans la version 2.4 : les jeux en famille et la maison sur la télé
 
-Votre musique devient un jeu : un extrait de **15 secondes**, **4 propositions**, et il faut trouver le **titre** ou l'**artiste**.
+Des fonctions qu'aucune application Jellyfin ne propose :
 
-- **En solo** pour battre son record, ou **à plusieurs** : on choisit les joueurs parmi les profils et on se passe la télécommande.
-- **La musique au choix** : toute la médiathèque, un genre, une playlist ou une décennie.
-- **À deviner** : le titre, l'artiste, ou les deux au hasard.
-- **Plus on est rapide, plus on marque** (3, 2 ou 1 point), et le **record** de chaque profil est retenu.
+- **Blind test familial** : votre musique, 15 secondes d'extrait, 4 propositions. On devine le **titre**, l'**artiste**, les deux, ou l'**année**.
+  En solo, à plusieurs en se passant la télécommande, ou **en équipes** (rouges contre bleus). **Note sur 100** et **top 10 des records**.
+- **Ciné-quiz** (onglet Films) : l'image d'un de vos films, d'abord en **gros pixels**, se précise seconde après seconde. Ou bien sa **musique**.
+- **La sonnette sur la télé** : avec **Home Assistant** (Ring, Nest, Aqara…), la caméra de l'entrée s'affiche dans un coin de l'écran
+  quand on sonne, **sans couper le film**. Configuration par QR code, la clé d'accès est chiffrée sur le téléphone.
+- **Karaoké** : les paroles se colorent au fil du chant (mot à mot si le fichier le permet), quatre façons de les lire avec **P+ / P-**,
+  et la **romanisation** des chansons japonaises, chinoises ou coréennes (plugin Fancy Lyrics).
+- **Mix du jour** et **radios de vos artistes**, un **diaporama de toutes vos photos**, des **sous-titres à télécharger** depuis le canapé,
+  et un **thème de Noël** tout le mois de décembre.
 
 <p align="center">
-<img src="docs/blind-test.jpg" alt="Blind test : la bonne réponse avec la pochette" width="400">
-<img src="docs/blind-test-scores.jpg" alt="Blind test : le classement et les records" width="400">
+<img src="docs/blind-test.jpg" alt="Blind test : joueurs, réglages et records" width="400">
+<img src="docs/cine-quiz.jpg" alt="Ciné-quiz : l'image du film pixelisée et quatre titres" width="400">
+</p>
+<p align="center">
+<img src="docs/sonnette.jpg" alt="La sonnette sur la télé pendant un film" width="400">
+<img src="docs/karaoke.jpg" alt="Karaoké avec romanisation" width="400">
 </p>
 
-## Nouveau dans la version 2.3 : la musique et les photos
+Tout le détail : [l'historique des versions](CHANGELOG.md). Tutoriels : [la sonnette sur la télé](https://eddyflix.leddy.info/sonnette.html),
+[paroles en karaoké et romanisation](https://eddyflix.leddy.info/paroles.html).
+
+## Version 2.3 : la musique et les photos
 
 - **Onglet Musique** : « À la une » (écoutés récemment, titres favoris, playlists, genres), albums, artistes en cercle et clips musicaux.
 - **25 genres illustrés** (dont la K-pop), fournis avec l'application.
